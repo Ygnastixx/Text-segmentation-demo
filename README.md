@@ -81,7 +81,8 @@ pip install -r requirements.txt
 
 ## Limites
 
-Ce démonstrateur utilise des articles journalistiques en anglais. Les résultats ne peuvent pas être directement généralisés aux commentaires Facebook, qui présentent des caractéristiques différentes : textes courts, langage informel, fautes d'orthographe et diversité linguistique.
+Ce démonstrateur utilise des articles journalistiques en anglais. Les résultats ne peuvent pas être directement généralisés sur d'autres types de documents, qui présentent des caractéristiques différentes : textes courts, langage informel, fautes d'orthographe et diversité linguistique.
+D'autres approches de prétraitement peuvent être utilisés pour améliorer les résultats pour d'autres types de documents en fonction de leur particularités.
 
 ## Remarques
 
